@@ -5,6 +5,7 @@
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=39D353&center=true&vCenter=true&width=600&lines=GCP+Cloud+DevOps+Engineer+%F0%9F%9A%80;GCP+%7C%7C+Terraform+%7C%7C+GKE+%7C%7C+GitHub+Actions;Building+Cloud-Native+Solutions+%E2%98%81%EF%B8%8F;Open+to+Opportunities+%F0%9F%8C%8F" alt="Typing SVG" />
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/bikram-singh-8026aa3b)
+[![AgentOps](https://raw.githubusercontent.com/bikram-singh/bikram-singh/main/assets/agentops-badge.svg)](https://agentops.gcpcloudhub.in/)
 [![Medium](https://img.shields.io/badge/Medium-000000?style=flat-square&logo=medium&logoColor=white)](https://medium.com/@bikram23march)
 [![Email](https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:bikram23march@gmail.com)
 [![Profile Views](https://komarev.com/ghpvc/?username=bikram-singh&style=flat-square&color=58a6ff&label=profile+views)](https://github.com/bikram-singh)
